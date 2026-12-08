@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["coarsening-cascade-prefs"],
+  "steps": [
+    {"name": "choose a case", "actions": [{"select": ["#case-select", "Tahiti/spmv"]}], "expect": [{"text": ["#evidence-table caption", "spmv on Tahiti"]}, {"text": ["#compare", "ratio"]}]},
+    {"name": "compare with the Unique Model", "actions": [{"select": ["#compare-select", "unique"]}], "expect": [{"text": ["#evidence-table", "Unique Model"]}]},
+    {"name": "open the extension notes", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) .detail-body"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["light", "dark"],
+  "minTabStops": 8
+}

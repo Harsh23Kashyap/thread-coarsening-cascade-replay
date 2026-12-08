@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/coarsening-case-Cypress-mriQ.json"
+exit 0
+PASS export Cypress/mriQ against oneshot: ratio 2.552, data a33a54ec60fe
+

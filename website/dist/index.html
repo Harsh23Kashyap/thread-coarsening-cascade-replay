@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Thread-coarsening cascade, replayed on released GPU measurements</title>
+  <meta name="description" content="An independent replay of the thread-coarsening cascade on released OpenCL runtimes, with a one-shot control and a case bench.">
+  <script type="module" crossorigin src="/thread-coarsening-cascade-replay/assets/main-DMtb5csn.js"></script>
+  <link rel="stylesheet" crossorigin href="/thread-coarsening-cascade-replay/assets/main-VKamC5Xz.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="wordmark"><span class="tick" aria-hidden="true"></span>Coarsening cascade replay</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="panel" hidden>
+      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app">
+      <section class="lead" aria-labelledby="question">
+        <div class="lead-paper">
+          <p class="kicker">The question</p>
+          <h1 id="question">Does a model that coarsens a GPU kernel one step at a time choose better than one that picks the factor in a single guess?</h1>
+          <p>Thread coarsening merges several GPU threads into one. Magni, Dubach and O'Boyle (PACT 2014) trained a cascade of small neural networks that doubles the coarsening factor, reads the features of the coarsened kernel, and stops when the next step is predicted not to help. On four GPUs they reported that it beat the single factor with the best average speedup.</p>
+        </div>
+        <div class="lead-ours panel">
+          <h2>Our replay on Kepler, Cypress and Tahiti</h2>
+          <p class="finding">On <span class="num">51</span> kernel and device cases, the cascade against a one-shot classifier had a geomean speedup ratio of <span class="num">1.032</span>, <span class="num">95</span>% CI <span class="num">0.903</span> to <span class="num">1.224</span>. By the pre-registered rule that is inconclusive.</p>
+          <p>Control on the same <span class="num">51</span> cases: geomean speedup over no coarsening <span class="num">0.931</span> for the cascade, <span class="num">0.902</span> for the one-shot classifier.</p>
+          <p id="saved-example" class="saved"></p>
+          <p><a class="action" href="#bench">Open the case bench</a></p>
+        </div>
+      </section>
+
+      <section id="bench" class="bench" aria-labelledby="bench-title">
+        <h2 id="bench-title">Case bench: one kernel on one GPU</h2>
+        <p class="muted">Pick a case and a predictor to compare with the cascade. Every value comes from the validated evaluation run; the ladder is the released runtime at each factor divided into the runtime at factor 1.</p>
+        <div class="controls">
+          <label>Case
+            <select id="case-select"></select>
+          </label>
+          <label>Compare the cascade with
+            <select id="compare-select">
+              <option value="oneshot">One-shot classifier</option>
+              <option value="unique">Unique Model (best average factor)</option>
+              <option value="frozen">Frozen cascade (never re-reads features)</option>
+            </select>
+          </label>
+          <div class="play">
+            <button id="play" type="button">Step through the cascade</button>
+            <span id="playstate" class="muted" aria-live="polite">ready</span>
+          </div>
+        </div>
+        <figure class="chart-figure">
+          <div class="scroll-region" role="region" aria-label="Factor ladder chart" tabindex="0">
+            <svg id="ladder" role="img" aria-labelledby="ladder-title ladder-desc" viewBox="0 0 640 330">
+              <title id="ladder-title">Factor ladder</title>
+              <desc id="ladder-desc"></desc>
+            </svg>
+          </div>
+          <figcaption class="muted">Line: measured speedup at each coarsening factor. Open ring: the released oracle factor, which is not always the fastest measured rung. Ticks below: the factor each predictor chose, one tick per seed.</figcaption>
+        </figure>
+        <div class="evidence">
+          <h3>Evidence for this case</h3>
+          <div class="scroll-region" role="region" aria-label="Choices per seed" tabindex="0">
+            <table id="evidence-table"></table>
+          </div>
+          <p id="compare" class="compare" aria-live="polite"></p>
+          <p><button id="export" type="button">Export this case as JSON</button></p>
+          <p class="muted">The export carries the data hash and claim ids; <code>python3 website/tools/check_export.py &lt;file&gt;</code> recomputes it from the shipped data.</p>
+        </div>
+      </section>
+
+      <section class="notes" aria-label="Details">
+        <details>
+          <summary>The paper: what it set out to do and how</summary>
+          <div class="detail-body">
+            <p>The paper asks which coarsening factor to apply to an OpenCL kernel on a given GPU. Its model is a cascade: at each step a network reads static features of the kernel as coarsened so far and decides whether doubling the factor again will help. The paper's baseline, the Unique Model, applies the one factor with the best average speedup on the training kernels for that GPU. Training and testing use leave-one-kernel-out cross-validation over 17 kernels.</p>
+            <p>We did not re-time any kernel. The measurements are the ones released with a later public reimplementation, and our models are reimplemented in scikit-learn.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Our extension: cascade against a one-shot classifier</summary>
+          <div class="detail-body">
+            <h3>Primary comparison on Kepler, Cypress and Tahiti (51 cases)</h3>
+            <p>The one-shot control is a classifier that sees only the uncoarsened kernel's features, with the same training kernels, oracle labels, network size and seeds. Cascade over one-shot: geomean ratio 1.032, 95% CI 0.903 to 1.224, inconclusive. The two chose differently in 31 of 51 cases: the cascade was better in 16 and the one-shot classifier in 15.</p>
+            <h3>Geomean speedups on the same 51 cases</h3>
+            <p>Cascade 0.931, one-shot control 0.902, frozen cascade 0.776, Unique Model 1.031.</p>
+            <h3>Mechanism check on the same 51 cases</h3>
+            <p>The frozen cascade reads the factor-1 features at every step. Cascade over frozen: 1.200, CI 1.041 to 1.450; the frozen cascade chose a different factor in 86 of 255 seed rows. The protocol counts the mechanism as supported only if the primary CI also sits above 1, so it is not supported.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Reproduction: how close we came to the paper</summary>
+          <div class="detail-body">
+            <h3>Cascade speedups per GPU, paper setup against this setup</h3>
+            <p>The paper reports cascade speedups of 1.11x on Kepler, 1.33x on Cypress and 1.30x on Tahiti. In this setup the geomeans are 0.819, 0.966 and 1.020. The setups differ: the released oracle factors match the paper's Table 5 in 50 of 68 cells, only 7 PCA feature components are released, and our network has no inner hyperparameter search. None of these causes was tested on its own.</p>
+            <h3>Unique Model baseline on the same 51 cases</h3>
+            <p>Cascade over Unique Model: 0.903, CI 0.795 to 1.057, inconclusive. The Unique Model was better in 33 of 51 cases.</p>
+            <h3>Fermi development slice (17 of 68 cases, before the seal)</h3>
+            <p>Cascade geomean 0.872 against the reported 1.16. A later public reimplementation on the same data reports 0.86x on that GPU.</p>
+            <h3>Worst single case in the evaluation</h3>
+            <p>The cascade's lowest speedup was 0.101.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Methods and limits</summary>
+          <div class="detail-body">
+            <p>17 kernels are the independent units, each on 3 devices, so the 51 cases are not independent. At 80% power the detectable effect lies between a ratio of about 1.19 and about 1.35. The confidence intervals come from a bootstrap over kernel clusters. Results cover these three GPUs and these 17 kernels only.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Evidence and checks</summary>
+          <div class="detail-body">
+            <p>An independent validator that shares no code with the runner passed 53 of 53 checks and rejected 9 of 9 planted corruptions. A clean rerun into a fresh folder matched on 59 compared fields with 0 differences. The page data is projected from those validated files, and a projection check compares every shipped field back to them.</p>
+            <p>Labels: actual local execution; separately implemented local validation; clean rerun; reported by the paper.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <div class="detail-body">
+            <ul>
+              <li>Alberto Magni, Christophe Dubach, Michael O'Boyle. Automatic Optimization of Thread-Coarsening for Graphics Processors. PACT 2014. <a href="https://doi.org/10.1145/2628071.2628087">publisher page (DOI)</a></li>
+              <li>Chris Cummins, Pavlos Petoumenos, Zheng Wang, Hugh Leather. End-to-end Deep Learning of Optimization Heuristics. PACT 2017. Released data from <a href="https://github.com/ChrisCummins/paper-end2end-dl">github.com/ChrisCummins/paper-end2end-dl</a> (GPL-3.0).</li>
+              <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Automatic Optimization of Thread-Coarsening for Graphics Processors; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/thread-coarsening-cascade-replay">Source and supplied research evidence</a></p></body>
+</html>

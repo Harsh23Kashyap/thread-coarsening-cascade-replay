@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "./scripts/run_eval.py", line 80, in <module>
+    main()
+  File "./scripts/run_eval.py", line 66, in main
+    integrity.append_progress(os.path.join(out, "progress.jsonl"), {"device": device, "seed": seed, "done": True})
+  File "./../../toolkit/prt/integrity.py", line 110, in append_progress
+    with open(path, "a") as f:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './results/eval-rerun/progress.jsonl'

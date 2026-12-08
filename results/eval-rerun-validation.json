@@ -1,0 +1,388 @@
+{
+ "validator": "validate/validate_eval.py",
+ "inputs": {
+  "results/eval-rerun/rows.csv": "e626d265307d53130dd88f25be5307e93f6ae3a2aa160a22e5e128587ed1796a",
+  "results/eval-rerun/per_case.csv": "616e9c7bf87e31816191eead98c603004d144f5cda3de75b2f3899bc9904a83b",
+  "results/eval-rerun/summary.json": "1ee87be7846ba2c11397c3d4cd4f8c92021bafefb14ff24cfa2f37ac1d291c6f"
+ },
+ "data_inputs": {
+  "pact-2014-runtimes.csv": "a939931e48a98fab3bf2a76079e9233f16045be39b3046288a228de88329ecaf",
+  "pact-2014-oracles.csv": "34f3ed943494bee8a030c5f8877ebcaa3d39a679154307f841e8c54e113005c1"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "released data sha256 match FEASIBILITY.md",
+   "ok": true,
+   "detail": "2 of 2"
+  },
+  {
+   "name": "row count 3 devices x 17 kernels x 5 seeds x 4 methods = 1020",
+   "ok": true,
+   "detail": "1020"
+  },
+  {
+   "name": "unique (device, kernel, seed, method) keys",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "devices are the evaluation cohort only (no Fermi)",
+   "ok": true,
+   "detail": "['Cypress', 'Kepler', 'Tahiti']"
+  },
+  {
+   "name": "17 released kernels, each present",
+   "ok": true,
+   "detail": "17"
+  },
+  {
+   "name": "seeds 0 to 4",
+   "ok": true,
+   "detail": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "name": "methods",
+   "ok": true,
+   "detail": "['cascade', 'frozen', 'oneshot', 'unique']"
+  },
+  {
+   "name": "full factorial membership",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every chosen factor has a released runtime",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "oracle factor matches the released oracle file",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "speedup = runtime(cf 1) / runtime(cf), all rows",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "frac_oracle = speedup / oracle speedup, all rows",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "per_case.csv has the 51 cases",
+   "ok": true,
+   "detail": "51"
+  },
+  {
+   "name": "per_case.csv = geomean over 5 seeds of rows.csv",
+   "ok": true,
+   "detail": "2.220446049250313e-16"
+  },
+  {
+   "name": "per_method cascade geomean, arith mean, min",
+   "ok": true,
+   "detail": "0.930995"
+  },
+  {
+   "name": "per_device Kepler cascade",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Cypress cascade",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Tahiti cascade",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_method frozen geomean, arith mean, min",
+   "ok": true,
+   "detail": "0.775953"
+  },
+  {
+   "name": "per_device Kepler frozen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Cypress frozen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Tahiti frozen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_method oneshot geomean, arith mean, min",
+   "ok": true,
+   "detail": "0.902166"
+  },
+  {
+   "name": "per_device Kepler oneshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Cypress oneshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Tahiti oneshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_method unique geomean, arith mean, min",
+   "ok": true,
+   "detail": "1.031103"
+  },
+  {
+   "name": "per_device Kepler unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Cypress unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per_device Tahiti unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary_cascade_vs_oneshot ratio",
+   "ok": true,
+   "detail": "1.0319548996388832"
+  },
+  {
+   "name": "primary_cascade_vs_oneshot counts (a better, b better, discordant, floor 20)",
+   "ok": true,
+   "detail": "(16, 15)"
+  },
+  {
+   "name": "primary_cascade_vs_oneshot n_cases 51, n_kernels 17",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary_cascade_vs_oneshot decision label follows its CI",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "primary_cascade_vs_oneshot CI brackets ratio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary_cascade_vs_oneshot CI recomputed (10,000 kernel resamples, seed 0)",
+   "ok": true,
+   "detail": "(0.902689, 1.224375)"
+  },
+  {
+   "name": "primary_cascade_vs_oneshot decision recomputed",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "mechanism_cascade_vs_frozen ratio",
+   "ok": true,
+   "detail": "1.1998088744701407"
+  },
+  {
+   "name": "mechanism_cascade_vs_frozen counts (a better, b better, discordant, floor 20)",
+   "ok": true,
+   "detail": "(20, 3)"
+  },
+  {
+   "name": "mechanism_cascade_vs_frozen n_cases 51, n_kernels 17",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism_cascade_vs_frozen decision label follows its CI",
+   "ok": true,
+   "detail": "a better"
+  },
+  {
+   "name": "mechanism_cascade_vs_frozen CI brackets ratio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism_cascade_vs_frozen CI recomputed (10,000 kernel resamples, seed 0)",
+   "ok": true,
+   "detail": "(1.041298, 1.449954)"
+  },
+  {
+   "name": "mechanism_cascade_vs_frozen decision recomputed",
+   "ok": true,
+   "detail": "a better"
+  },
+  {
+   "name": "secondary_cascade_vs_unique ratio",
+   "ok": true,
+   "detail": "0.9029115835954058"
+  },
+  {
+   "name": "secondary_cascade_vs_unique counts (a better, b better, discordant, floor 20)",
+   "ok": true,
+   "detail": "(18, 33)"
+  },
+  {
+   "name": "secondary_cascade_vs_unique n_cases 51, n_kernels 17",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary_cascade_vs_unique decision label follows its CI",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "secondary_cascade_vs_unique CI brackets ratio",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary_cascade_vs_unique CI recomputed (10,000 kernel resamples, seed 0)",
+   "ok": true,
+   "detail": "(0.794794, 1.057162)"
+  },
+  {
+   "name": "secondary_cascade_vs_unique decision recomputed",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "frozen differs from cascade (of 255 seed rows)",
+   "ok": true,
+   "detail": "86"
+  },
+  {
+   "name": "SD of per-case log ratio cascade over oneshot",
+   "ok": true,
+   "detail": "0.49808674110009976"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: speedup column permuted against its keys",
+   "rejected": true,
+   "failed_checks": [
+    "speedup = runtime(cf 1) / runtime(cf), all rows",
+    "per_case.csv = geomean over 5 seeds of rows.csv",
+    "per_method cascade geomean, arith mean, min",
+    "per_device Kepler cascade"
+   ]
+  },
+  {
+   "name": "reorder: two cases' cascade scores swapped in per_case.csv",
+   "rejected": true,
+   "failed_checks": [
+    "per_case.csv = geomean over 5 seeds of rows.csv"
+   ]
+  },
+  {
+   "name": "score change: one row speedup x 1.05",
+   "rejected": true,
+   "failed_checks": [
+    "speedup = runtime(cf 1) / runtime(cf), all rows",
+    "per_case.csv = geomean over 5 seeds of rows.csv",
+    "per_method cascade geomean, arith mean, min",
+    "per_device Kepler cascade"
+   ]
+  },
+  {
+   "name": "score change: primary ratio + 0.01 in summary.json",
+   "rejected": true,
+   "failed_checks": [
+    "primary_cascade_vs_oneshot ratio"
+   ]
+  },
+  {
+   "name": "membership change: one Tahiti kernel dropped",
+   "rejected": true,
+   "failed_checks": [
+    "row count 3 devices x 17 kernels x 5 seeds x 4 methods = 1020",
+    "full factorial membership"
+   ]
+  },
+  {
+   "name": "membership change: Kepler rows relabelled as the development device",
+   "rejected": true,
+   "failed_checks": [
+    "devices are the evaluation cohort only (no Fermi)",
+    "full factorial membership"
+   ]
+  },
+  {
+   "name": "label flip: primary decision inconclusive to a better",
+   "rejected": true,
+   "failed_checks": [
+    "primary_cascade_vs_oneshot decision label follows its CI"
+   ]
+  },
+  {
+   "name": "label flip: cascade and oneshot method labels swapped on two rows",
+   "rejected": true,
+   "failed_checks": [
+    "per_case.csv = geomean over 5 seeds of rows.csv",
+    "per_method cascade geomean, arith mean, min",
+    "per_device Kepler cascade",
+    "per_method oneshot geomean, arith mean, min"
+   ]
+  },
+  {
+   "name": "label flip: one oracle factor changed",
+   "rejected": true,
+   "failed_checks": [
+    "oracle factor matches the released oracle file"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_cascade_vs_oneshot": {
+   "ratio": 1.0319548996388832,
+   "a_better": 16,
+   "b_better": 15,
+   "discordant": 31,
+   "ci_low": 0.9026891188984261,
+   "ci_high": 1.2243754538225557,
+   "decision": "inconclusive"
+  },
+  "mechanism_cascade_vs_frozen": {
+   "ratio": 1.1998088744701407,
+   "a_better": 20,
+   "b_better": 3,
+   "discordant": 23,
+   "ci_low": 1.041298088259397,
+   "ci_high": 1.4499540648968166,
+   "decision": "a better"
+  },
+  "secondary_cascade_vs_unique": {
+   "ratio": 0.9029115835954058,
+   "a_better": 18,
+   "b_better": 33,
+   "discordant": 51,
+   "ci_low": 0.794794317685992,
+   "ci_high": 1.0571624029320588,
+   "decision": "inconclusive"
+  },
+  "frozen_differs_from_cascade": 86,
+  "sd_log_cascade_over_oneshot": 0.49808674110009976,
+  "primary_endpoint": 1.0319548996388832
+ }
+}

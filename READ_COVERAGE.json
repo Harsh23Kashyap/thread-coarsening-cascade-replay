@@ -1,0 +1,95 @@
+{
+ "paper": {
+  "title": "Automatic Optimization of Thread-Coarsening for Graphics Processors",
+  "version": "PACT 2014 accepted version, DOI 10.1145/2628071.2628087",
+  "url": "https://www.research.ed.ac.uk/files/19958629/magni14pact.pdf",
+  "pdf_sha256": "0e326b53fa801f41b31238e6ebfcf90e78f95502566ecc5f3526c36d1984ec02"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Repository cover page",
+  "Abstract",
+  "1 Introduction",
+  "4 Experimental setup (Table 2 devices)",
+  "5.1 Distribution of speedup (Figure 4)",
+  "6 Machine learning model: training, cascade NN model, features, feature selection (Figures 7, 8, 9; Tables 3, 4)",
+  "7 Results: Unique Factor Model, Performance Evaluation, Accuracy of prediction, Model analysis (Figures 10, 11; Table 5)",
+  "9 Conclusion"
+ ],
+ "pages_total": 13,
+ "pages_read": 9,
+ "pages_skimmed": 4,
+ "pages_read_list": [
+  1,
+  2,
+  5,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "pages_skimmed_list": [
+  3,
+  4,
+  6,
+  13
+ ],
+ "figures_total": 16,
+ "figures_inspected": [
+  "Figure 4 (image)",
+  "Table 2 (image)",
+  "Figure 10 (image)",
+  "Table 5 (image, high resolution)",
+  "Figure 7 (text only)",
+  "Figure 8 (text only)",
+  "Figure 9 (text only)",
+  "Figure 11 (text only)",
+  "Table 3 (text only)",
+  "Table 4 (text only)"
+ ],
+ "code": {
+  "repo": "https://github.com/ChrisCummins/paper-end2end-dl",
+  "commit": "df6fa690cbf18bdcab23f26c5832f36884f037b5",
+  "license": "GPL-3.0",
+  "files_read": [
+   {
+    "path": "code/Case Study B.ipynb (cells 1, 3, 5, 7, 12, 14: data loading, model interface, cascading features, LOOCV evaluate, Magni class)",
+    "lines": 358
+   },
+   {
+    "path": "code/requirements.txt",
+    "lines": 13
+   },
+   {
+    "path": "README.md",
+    "lines": 40
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "code/Case Study B.ipynb DeepTune and DeepTune-TL cells",
+   "reason": "Keras LSTM path, not the reproduced result"
+  },
+  {
+   "path": "code/Case Study A.ipynb",
+   "reason": "device mapping, other paper"
+  },
+  {
+   "path": "data/case-study-b/our-models-aa, our-models-ab",
+   "reason": "150 MB of pickled trained models; pickles are never loaded"
+  },
+  {
+   "path": "Section 2 (OpenCL and coarsening background), Section 3 (motivating example), Section 5.2 (Figure 5, Figure 6), Section 8 (related work)",
+   "reason": "skimmed, no claim drawn from them"
+  }
+ ],
+ "open_questions": [
+  "The released oracle coarsening factors match the Table 5 Best column in 50 of 68 cells; why do 18 differ (local work size held fixed in the release, or a later re-measurement)?",
+  "The released data has 89 rows, not 17 x 6 = 102; which kernels lack the larger factors, and is that a legality limit or missing data?",
+  "The paper does not give the NN size, training settings or the PCA input scaling; the release ships PCA features already computed, so the feature pipeline cannot be rerun from LLVM.",
+  "Figure 10 averages are named 'geomean' in the plot; the text calls 1.16x to 1.33x 'average'. Which mean is it?"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "thread-coarsening-cascade-replay",
+ "institution": "University of Edinburgh",
+ "area": "compilers: machine-learned thread-coarsening factor prediction for GPUs",
+ "accent": "#3c6e00",
+ "type_pairing": "Futura headings / Charter text / Menlo figures",
+ "archetype": "bench-sheet split: question and the paper's claim beside our replay result, one case bench below",
+ "signature": "coarsening-factor ladder 1 to 32 with a stop tick where each predictor halted"
+}

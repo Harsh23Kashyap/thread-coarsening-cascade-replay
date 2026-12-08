@@ -1,0 +1,42 @@
+{
+ "cascade": {
+  "geomean": 0.8724417711825114,
+  "arith_mean": 0.9169545191300029,
+  "min": 0.29855159519076746
+ },
+ "frozen": {
+  "geomean": NaN,
+  "arith_mean": 0.9025059669541009,
+  "min": 0.047352865587252636
+ },
+ "oneshot": {
+  "geomean": 0.815640945336468,
+  "arith_mean": 0.9147341901910706,
+  "min": 0.16290301185942477
+ },
+ "unique": {
+  "geomean": 0.8287440964356719,
+  "arith_mean": 1.0116736694897357,
+  "min": 0.15804813381551627
+ },
+ "cascade_vs_unique": {
+  "ratio": 1.0527275849502615,
+  "ci_low": 0.8473281265274764,
+  "ci_high": 1.3674884280470294,
+  "n_cases": 17,
+  "n_kernels": 17,
+  "a_better": 7,
+  "b_better": 10
+ },
+ "cascade_vs_oneshot": {
+  "ratio": 1.0696394978339543,
+  "ci_low": 0.9022658934765632,
+  "ci_high": 1.3455213669587374,
+  "n_cases": 17,
+  "n_kernels": 17,
+  "a_better": 6,
+  "b_better": 7
+ },
+ "frozen_differs_from_cascade": 30,
+ "frozen_rows": 85
+}

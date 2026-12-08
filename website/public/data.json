@@ -1,0 +1,6712 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "source": "results/eval (validated by results/eval-validation.json, matched by results/rerun.json); ladders from the released pact-2014-runtimes.csv",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 51 kernel and device cases, the cascade over one-shot geomean speedup ratio was 1.032, 95% CI 0.903 to 1.224, so the pre-registered result is inconclusive.",
+   "display_values": [
+    "51",
+    "1.032",
+    "95",
+    "0.903",
+    "1.224"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The cascade and the one-shot classifier chose differently in 31 of 51 cases: the cascade was better in 16 and the one-shot classifier in 15.",
+   "display_values": [
+    "31",
+    "51",
+    "16",
+    "15"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Geomean speedup over no coarsening: cascade 0.931, one-shot control 0.902, frozen cascade 0.776, Unique Model 1.031.",
+   "display_values": [
+    "0.931",
+    "0.902",
+    "0.776",
+    "1.031"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Cascade over Unique Model was 0.903, CI 0.795 to 1.057, inconclusive; the Unique Model was better in 33 of 51 cases.",
+   "display_values": [
+    "0.903",
+    "0.795",
+    "1.057",
+    "33",
+    "51"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Cascade over frozen cascade was 1.200, CI 1.041 to 1.450, and the frozen cascade chose a different factor in 86 of 255 seed rows; the mechanism is not supported because the primary CI includes 1.",
+   "display_values": [
+    "1.200",
+    "1.041",
+    "1.450",
+    "86",
+    "255"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The paper reports cascade speedups of 1.11x on Kepler, 1.33x on Cypress and 1.30x on Tahiti; this setup gives geomeans of 0.819, 0.966 and 1.020, a difference in setup (50 of 68 oracle cells match Table 5, 7 PCA features only, no inner hyperparameter search).",
+   "display_values": [
+    "1.11",
+    "1.33",
+    "1.30",
+    "0.819",
+    "0.966",
+    "1.020",
+    "50",
+    "68",
+    "7"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "On the Fermi development slice (17 of 68 cases, before the seal) the cascade geomean was 0.872 against the reported 1.16; a later public reimplementation on the same data reports 0.86x.",
+   "display_values": [
+    "17",
+    "68",
+    "0.872",
+    "1.16",
+    "0.86"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The cascade's worst single case was a speedup of 0.101.",
+   "display_values": [
+    "0.101"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "An independent validator passed 53 of 53 checks and rejected 9 of 9 planted corruptions; a clean rerun matched on 59 compared fields with 0 differences.",
+   "display_values": [
+    "53",
+    "9",
+    "59",
+    "0"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "17 kernels are the independent units; each appears on 3 devices, so the detectable effect at 80% power lies between a ratio of about 1.19 and about 1.35.",
+   "display_values": [
+    "17",
+    "3",
+    "80",
+    "1.19",
+    "1.35"
+   ]
+  }
+ ],
+ "case_claim_ids": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "cases": [
+  {
+   "id": "Kepler/binarySearch",
+   "device": "Kepler",
+   "kernel": "binarySearch",
+   "oracle_cf": 16,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9553376906318083,
+    "4": 0.9354666666666667,
+    "8": 0.9408188807437868,
+    "16": 1.0189775367931835
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 0.9553376906318083,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.9553376906318083
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9553376906318083
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9553376906318083
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9553376906318083
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9553376906318083
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/blackscholes",
+   "device": "Kepler",
+   "kernel": "blackscholes",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.1299020891146134,
+    "4": 1.1714254695472803,
+    "8": 1.1608703838188223
+   },
+   "geomean": {
+    "cascade": 1.0760302656821341,
+    "oneshot": 1.0760302656821341,
+    "unique": 1.1299020891146134,
+    "frozen": 1.0936295564221563
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.1299020891146134
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 1.1608703838188223
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 1.1608703838188223
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 1.1608703838188223
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/convolution",
+   "device": "Kepler",
+   "kernel": "convolution",
+   "oracle_cf": 8,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.0002943947244465,
+    "4": 0.9913637159362783,
+    "8": 1.0010016497761018,
+    "16": 0.940281160061988
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.0002943947244465,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.0002943947244465
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.0002943947244465
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.0002943947244465
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.0002943947244465
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.0002943947244465
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/dwtHaar1D",
+   "device": "Kepler",
+   "kernel": "dwtHaar1D",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.4335016835016836,
+    "4": 1.6224198158145442,
+    "8": 1.1736733287388008,
+    "16": 0.7556947046642343
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.4335016835016836,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.4335016835016836
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.4335016835016836
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.4335016835016836
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.4335016835016836
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.4335016835016836
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/fastWalsh",
+   "device": "Kepler",
+   "kernel": "fastWalsh",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9905462558197391,
+    "4": 0.9798207066268237,
+    "8": 0.9732513880643923,
+    "16": 0.9570427855229723
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 0.9905462558197391,
+    "unique": 0.9905462558197391,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9905462558197391
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/floydWarshall",
+   "device": "Kepler",
+   "kernel": "floydWarshall",
+   "oracle_cf": 8,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.6449489216799091,
+    "4": 1.8660829255730105,
+    "8": 1.8933890776064803,
+    "16": 1.779906656841071,
+    "32": 1.6847244826784469
+   },
+   "geomean": {
+    "cascade": 1.2713514810151254,
+    "oneshot": 1.779906656841071,
+    "unique": 1.6449489216799091,
+    "frozen": 1.2320024028423968
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.8660829255730105
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.779906656841071
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 1.779906656841071
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 1.779906656841071
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 1.779906656841071
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 1.779906656841071
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.779906656841071
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.6449489216799091
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.6449489216799091
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.6449489216799091
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.6449489216799091
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.6449489216799091
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 32,
+      "speedup": 1.6847244826784469
+     },
+     {
+      "seed": 4,
+      "cf": 32,
+      "speedup": 1.6847244826784469
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/mriQ",
+   "device": "Kepler",
+   "kernel": "mriQ",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9989370316543006,
+    "4": 0.9761581961677844,
+    "8": 0.530093904796297,
+    "16": 0.1970377022083785
+   },
+   "geomean": {
+    "cascade": 0.6331399466089097,
+    "oneshot": 0.19703770220837843,
+    "unique": 0.9989370316543006,
+    "frozen": 0.19703770220837843
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.530093904796297
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9989370316543006
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9989370316543006
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9761581961677844
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.9989370316543006
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9989370316543006
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9989370316543006
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9989370316543006
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9989370316543006
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.1970377022083785
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/mt",
+   "device": "Kepler",
+   "kernel": "mt",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.1096774193548387,
+    "4": 1.054834054834055,
+    "8": 0.940192926045016,
+    "16": 0.8887537993920973,
+    "32": 0.8169879854708019
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.1096774193548387,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.1096774193548387
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.1096774193548387
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.1096774193548387
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.1096774193548387
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.1096774193548387
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/mtLocal",
+   "device": "Kepler",
+   "kernel": "mtLocal",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.3237704918032787,
+    "4": 1.334710743801653,
+    "8": 1.2992759452936444,
+    "16": 1.1333333333333333,
+    "32": 0.842901878914405
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.3237704918032787,
+    "unique": 1.3237704918032787,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.3237704918032787
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/mvCoal",
+   "device": "Kepler",
+   "kernel": "mvCoal",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.5397169893219897,
+    "4": 0.1959993064203408,
+    "8": 0.06528045025345132,
+    "16": 0.020168890532592368
+   },
+   "geomean": {
+    "cascade": 0.1013378529231879,
+    "oneshot": 0.08133499041952198,
+    "unique": 0.1959993064203408,
+    "frozen": 0.02016889053259236
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.06528045025345132
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.06528045025345132
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.06528045025345132
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.06528045025345132
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.06528045025345132
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.06528045025345132
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.06528045025345132
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.1959993064203408
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.020168890532592368
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.020168890532592368
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.020168890532592368
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.020168890532592368
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.020168890532592368
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/mvUncoal",
+   "device": "Kepler",
+   "kernel": "mvUncoal",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.5258506460174526,
+    "4": 0.6426640081700141,
+    "8": 0.5477194073153041,
+    "16": 0.5490939913824266
+   },
+   "geomean": {
+    "cascade": 0.5490939913824266,
+    "oneshot": 0.5490939913824266,
+    "unique": 0.5258506460174526,
+    "frozen": 0.5490939913824266
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.5258506460174526
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.5258506460174526
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.5258506460174526
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.5258506460174526
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.5258506460174526
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.5490939913824266
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/nbody",
+   "device": "Kepler",
+   "kernel": "nbody",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.3187349750630897,
+    "4": 1.2139310466313258,
+    "8": 0.914687284182845
+   },
+   "geomean": {
+    "cascade": 0.914687284182845,
+    "oneshot": 1.2139310466313258,
+    "unique": 1.3187349750630897,
+    "frozen": 0.914687284182845
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.2139310466313258
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.2139310466313258
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.2139310466313258
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.2139310466313258
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.2139310466313258
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.3187349750630897
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.3187349750630897
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.3187349750630897
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.3187349750630897
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.3187349750630897
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.914687284182845
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/reduce",
+   "device": "Kepler",
+   "kernel": "reduce",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9715659725464563,
+    "4": 0.9084618490990254,
+    "8": 0.9564937601985705,
+    "16": 0.5608063494630177
+   },
+   "geomean": {
+    "cascade": 0.9483170632160932,
+    "oneshot": 0.9084618490990254,
+    "unique": 0.9715659725464563,
+    "frozen": 0.6295791511035035
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9084618490990254
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9084618490990254
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9715659725464563
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.9564937601985705
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9084618490990254
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9084618490990254
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9084618490990254
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.9084618490990254
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9084618490990254
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.9715659725464563
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9715659725464563
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9715659725464563
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9715659725464563
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9715659725464563
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.5608063494630177
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.5608063494630177
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.5608063494630177
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.5608063494630177
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/sgemm",
+   "device": "Kepler",
+   "kernel": "sgemm",
+   "oracle_cf": 16,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.1713038094612722,
+    "4": 1.3319696941412407,
+    "8": 1.4526982612691746,
+    "16": 1.588591711911146,
+    "32": 1.1889535852524031
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.1713038094612722,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.1713038094612722
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.1713038094612722
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.1713038094612722
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.1713038094612722
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.1713038094612722
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/sobel",
+   "device": "Kepler",
+   "kernel": "sobel",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.0670986793536215,
+    "4": 0.9679315476190476,
+    "8": 0.8458387516254876,
+    "16": 0.7307195416502836,
+    "32": 0.3657603958725785
+   },
+   "geomean": {
+    "cascade": 0.9670691196047604,
+    "oneshot": 0.9670691196047604,
+    "unique": 1.0670986793536215,
+    "frozen": 0.8177853679241678
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.8458387516254876
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.8458387516254876
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.0670986793536215
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.0670986793536215
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.0670986793536215
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.0670986793536215
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.0670986793536215
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 32,
+      "speedup": 0.3657603958725785
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/spmv",
+   "device": "Kepler",
+   "kernel": "spmv",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.5416120576671035,
+    "4": 0.3327294685990338,
+    "8": 0.2056481711868624,
+    "16": 0.1300960176294664
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 0.17123025839760078,
+    "unique": 0.5416120576671035,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.2056481711868624
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.2056481711868624
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.1300960176294664
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.1300960176294664
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.2056481711868624
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.5416120576671035
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.5416120576671035
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.5416120576671035
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.5416120576671035
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.5416120576671035
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Kepler/stencil",
+   "device": "Kepler",
+   "kernel": "stencil",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9721515895932997,
+    "4": 0.8744031890219084,
+    "8": 0.8517315812990478,
+    "16": 0.827758512076231
+   },
+   "geomean": {
+    "cascade": 0.827758512076231,
+    "oneshot": 0.8517315812990478,
+    "unique": 0.9721515895932997,
+    "frozen": 0.827758512076231
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.8517315812990478
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.8517315812990478
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.8517315812990478
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.8517315812990478
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.8517315812990478
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.9721515895932997
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9721515895932997
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9721515895932997
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9721515895932997
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9721515895932997
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.827758512076231
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/binarySearch",
+   "device": "Cypress",
+   "kernel": "binarySearch",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.6298691253364685,
+    "4": 1.4115109455802364,
+    "8": 1.0316741195286745,
+    "16": 0.7071597329530878
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.2297322145734615,
+    "unique": 1.4115109455802364,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.4115109455802364
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/blackscholes",
+   "device": "Cypress",
+   "kernel": "blackscholes",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.96455421196857,
+    "4": 0.9505623533637028,
+    "8": 0.942416063488139
+   },
+   "geomean": {
+    "cascade": 0.96455421196857,
+    "oneshot": 0.9505623533637028,
+    "unique": 0.9505623533637028,
+    "frozen": 0.942416063488139
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.96455421196857
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.96455421196857
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.96455421196857
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.96455421196857
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.96455421196857
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9505623533637028
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.942416063488139
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.942416063488139
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.942416063488139
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.942416063488139
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.942416063488139
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/convolution",
+   "device": "Cypress",
+   "kernel": "convolution",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.029962459622268,
+    "4": 1.0255415160711423,
+    "8": 0.9487683091594049,
+    "16": 0.5541638830897704
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.0255415160711423,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.0255415160711423
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.0255415160711423
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.0255415160711423
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.0255415160711423
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.0255415160711423
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/dwtHaar1D",
+   "device": "Cypress",
+   "kernel": "dwtHaar1D",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.457883566128991,
+    "4": 1.8286494509480022,
+    "8": 1.5249927245138768,
+    "16": 1.1189385003426748
+   },
+   "geomean": {
+    "cascade": 1.2538157016959717,
+    "oneshot": 1.0783123222888908,
+    "unique": 1.8286494509480022,
+    "frozen": 1.0697535351972345
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.457883566128991
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.457883566128991
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.457883566128991
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.457883566128991
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.8286494509480022
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.8286494509480022
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.8286494509480022
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.8286494509480022
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.8286494509480022
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 1.1189385003426748
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 1.1189385003426748
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.1189385003426748
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/fastWalsh",
+   "device": "Cypress",
+   "kernel": "fastWalsh",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.0589692737430167,
+    "4": 1.0583130014348645,
+    "8": 1.0539805307003582,
+    "16": 0.18102231186861437
+   },
+   "geomean": {
+    "cascade": 0.2574851597362387,
+    "oneshot": 1.0583130014348645,
+    "unique": 1.0583130014348645,
+    "frozen": 0.18102231186861437
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 1.0539805307003582
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.0583130014348645
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.18102231186861437
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/floydWarshall",
+   "device": "Cypress",
+   "kernel": "floydWarshall",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.9584015971009145,
+    "4": 2.160227871128345,
+    "8": 1.5879788680042053,
+    "16": 1.0068162295429446,
+    "32": 0.15044449889896297
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 2.160227871128345,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 2.160227871128345
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 2.160227871128345
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 2.160227871128345
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 2.160227871128345
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 2.160227871128345
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/mriQ",
+   "device": "Cypress",
+   "kernel": "mriQ",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.1247467241688567,
+    "4": 1.1470686806871093,
+    "8": 0.4424395238439417,
+    "16": 0.16224508029629583
+   },
+   "geomean": {
+    "cascade": 1.1291760912184927,
+    "oneshot": 0.44243952384394164,
+    "unique": 1.1470686806871093,
+    "frozen": 0.16224508029629583
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.1247467241688567
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.1247467241688567
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.1247467241688567
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.1470686806871093
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.1247467241688567
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.4424395238439417
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.4424395238439417
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.4424395238439417
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.4424395238439417
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.4424395238439417
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.1470686806871093
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.1470686806871093
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.1470686806871093
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.1470686806871093
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.1470686806871093
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.16224508029629583
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.16224508029629583
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.16224508029629583
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.16224508029629583
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.16224508029629583
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/mt",
+   "device": "Cypress",
+   "kernel": "mt",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.2019090329349325,
+    "4": 1.7694928600632978,
+    "8": 1.6764110926732692,
+    "16": 1.435398940308408,
+    "32": 1.4288928562694123
+   },
+   "geomean": {
+    "cascade": 1.3506227168916458,
+    "oneshot": 1.2019090329349325,
+    "unique": 1.7694928600632978,
+    "frozen": 1.2387960131693665
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 1.435398940308408
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.7694928600632978
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.7694928600632978
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.2019090329349325
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.2019090329349325
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.2019090329349325
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.2019090329349325
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.2019090329349325
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.7694928600632978
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.7694928600632978
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.7694928600632978
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.7694928600632978
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.7694928600632978
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 32,
+      "speedup": 1.4288928562694123
+     },
+     {
+      "seed": 1,
+      "cf": 32,
+      "speedup": 1.4288928562694123
+     },
+     {
+      "seed": 2,
+      "cf": 32,
+      "speedup": 1.4288928562694123
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/mtLocal",
+   "device": "Cypress",
+   "kernel": "mtLocal",
+   "oracle_cf": 32,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.1172249623888328,
+    "4": 1.3880132303047796,
+    "8": 1.238271933268324,
+    "16": 1.5780008499696054,
+    "32": 1.710945201084896
+   },
+   "geomean": {
+    "cascade": 1.603806930484872,
+    "oneshot": 1.3880132303047796,
+    "unique": 1.3880132303047796,
+    "frozen": 1.710945201084896
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     },
+     {
+      "seed": 1,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 1.238271933268324
+     },
+     {
+      "seed": 3,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     },
+     {
+      "seed": 4,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.3880132303047796
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     },
+     {
+      "seed": 1,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     },
+     {
+      "seed": 2,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     },
+     {
+      "seed": 3,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     },
+     {
+      "seed": 4,
+      "cf": 32,
+      "speedup": 1.710945201084896
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/mvCoal",
+   "device": "Cypress",
+   "kernel": "mvCoal",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.772191104508584,
+    "4": 0.3077435858964741,
+    "8": 0.09776040226871932,
+    "16": 0.028056031387241505
+   },
+   "geomean": {
+    "cascade": 0.15564328340050537,
+    "oneshot": 0.6424179060085854,
+    "unique": 0.3077435858964741,
+    "frozen": 0.057335155009069404
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.09776040226871932
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.09776040226871932
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.09776040226871932
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.09776040226871932
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.772191104508584
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.772191104508584
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.772191104508584
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.3077435858964741
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.772191104508584
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.3077435858964741
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.3077435858964741
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.3077435858964741
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.3077435858964741
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.3077435858964741
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.028056031387241505
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.028056031387241505
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.028056031387241505
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.028056031387241505
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/mvUncoal",
+   "device": "Cypress",
+   "kernel": "mvUncoal",
+   "oracle_cf": 8,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.1033305762711447,
+    "4": 1.3541593911666379,
+    "8": 1.918322476737436,
+    "16": 1.8300632020423049
+   },
+   "geomean": {
+    "cascade": 1.918322476737436,
+    "oneshot": 1.918322476737436,
+    "unique": 1.3541593911666379,
+    "frozen": 1.8300632020423049
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 1.918322476737436
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.3541593911666379
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.3541593911666379
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.3541593911666379
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.3541593911666379
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.3541593911666379
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 1.8300632020423049
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 1.8300632020423049
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 1.8300632020423049
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 1.8300632020423049
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.8300632020423049
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/nbody",
+   "device": "Cypress",
+   "kernel": "nbody",
+   "oracle_cf": 8,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.7975109248677374,
+    "4": 2.7987606237892217,
+    "8": 3.1809102512722367,
+    "16": 2.673161819384032
+   },
+   "geomean": {
+    "cascade": 3.1005181902363343,
+    "oneshot": 2.819075355694689,
+    "unique": 2.7987606237892217,
+    "frozen": 2.673161819384032
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 3.1809102512722367
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 3.1809102512722367
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 3.1809102512722367
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 3.1809102512722367
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 3.1809102512722367
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 2.673161819384032
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 2.673161819384032
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 2.7987606237892217
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 2.673161819384032
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 2.673161819384032
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 2.673161819384032
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 2.673161819384032
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 2.673161819384032
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/reduce",
+   "device": "Cypress",
+   "kernel": "reduce",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.2314928593966281,
+    "4": 1.0913663785823307,
+    "8": 0.7522491765045439,
+    "16": 0.3977264289600968
+   },
+   "geomean": {
+    "cascade": 0.7522491765045439,
+    "oneshot": 1.0913663785823307,
+    "unique": 1.0913663785823307,
+    "frozen": 0.3977264289600968
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.7522491765045439
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.7522491765045439
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.7522491765045439
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.7522491765045439
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.7522491765045439
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.0913663785823307
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.3977264289600968
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.3977264289600968
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.3977264289600968
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.3977264289600968
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.3977264289600968
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/sgemm",
+   "device": "Cypress",
+   "kernel": "sgemm",
+   "oracle_cf": 8,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.3235211210253621,
+    "4": 1.5834059779578884,
+    "8": 1.7554078705774634,
+    "16": 1.6826384992884316,
+    "32": 1.3684303725700813
+   },
+   "geomean": {
+    "cascade": 1.7554078705774634,
+    "oneshot": 1.7554078705774634,
+    "unique": 1.5834059779578884,
+    "frozen": 1.3684303725700813
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 1.7554078705774634
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.5834059779578884
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.5834059779578884
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.5834059779578884
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.5834059779578884
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.5834059779578884
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 32,
+      "speedup": 1.3684303725700813
+     },
+     {
+      "seed": 1,
+      "cf": 32,
+      "speedup": 1.3684303725700813
+     },
+     {
+      "seed": 2,
+      "cf": 32,
+      "speedup": 1.3684303725700813
+     },
+     {
+      "seed": 3,
+      "cf": 32,
+      "speedup": 1.3684303725700813
+     },
+     {
+      "seed": 4,
+      "cf": 32,
+      "speedup": 1.3684303725700813
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/sobel",
+   "device": "Cypress",
+   "kernel": "sobel",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.0416420816989078,
+    "4": 1.0523012926943454,
+    "8": 1.045762750646399,
+    "16": 0.7820019011406845,
+    "32": 0.41060294795852975
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0416420816989078,
+    "unique": 1.0523012926943454,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.0416420816989078
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.0416420816989078
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.0416420816989078
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.0416420816989078
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.0416420816989078
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.0523012926943454
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.0523012926943454
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.0523012926943454
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.0523012926943454
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.0523012926943454
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/spmv",
+   "device": "Cypress",
+   "kernel": "spmv",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.627016776522045,
+    "4": 0.3601767501515378,
+    "8": 0.19940567382095317,
+    "16": 0.11136265792786687
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 0.627016776522045,
+    "unique": 0.3601767501515378,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.627016776522045
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.627016776522045
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.627016776522045
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.627016776522045
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.627016776522045
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.3601767501515378
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.3601767501515378
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.3601767501515378
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.3601767501515378
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.3601767501515378
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Cypress/stencil",
+   "device": "Cypress",
+   "kernel": "stencil",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.8171489091447032,
+    "4": 0.705251072591173,
+    "8": 0.6063554537517118,
+    "16": 0.6013901645626346
+   },
+   "geomean": {
+    "cascade": 0.6013901645626346,
+    "oneshot": 0.8171489091447032,
+    "unique": 0.705251072591173,
+    "frozen": 0.6013901645626346
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.8171489091447032
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.8171489091447032
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.8171489091447032
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.8171489091447032
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.8171489091447032
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.705251072591173
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.705251072591173
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.705251072591173
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.705251072591173
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.705251072591173
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.6013901645626346
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/binarySearch",
+   "device": "Tahiti",
+   "kernel": "binarySearch",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.0978231362392423,
+    "4": 1.6763575661838022,
+    "8": 1.6503248149822978,
+    "16": 1.2476860730783983
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.6763575661838022,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.6763575661838022
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.6763575661838022
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.6763575661838022
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.6763575661838022
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.6763575661838022
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/blackscholes",
+   "device": "Tahiti",
+   "kernel": "blackscholes",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.0130763071893727,
+    "4": 0.8817619783616693,
+    "8": 0.8738048000573249
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0104474376056973,
+    "unique": 0.8817619783616693,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.0130763071893727
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.0130763071893727
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.0130763071893727
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.0130763071893727
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.8817619783616693
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.8817619783616693
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.8817619783616693
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.8817619783616693
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.8817619783616693
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/convolution",
+   "device": "Tahiti",
+   "kernel": "convolution",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9633652666092722,
+    "4": 0.8627036071059495,
+    "8": 0.5086019321709362,
+    "16": 0.35288552507095555
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 0.8627036071059495,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.8627036071059495
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.8627036071059495
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.8627036071059495
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.8627036071059495
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.8627036071059495
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/dwtHaar1D",
+   "device": "Tahiti",
+   "kernel": "dwtHaar1D",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.6265419460510826,
+    "4": 1.986109375,
+    "8": 1.7563924527259036,
+    "16": 1.279645233708838
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.986109375,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.986109375
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.986109375
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.986109375
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.986109375
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.986109375
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/fastWalsh",
+   "device": "Tahiti",
+   "kernel": "fastWalsh",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9785068737076483,
+    "4": 0.8917521899242608,
+    "8": 0.7253047289587597,
+    "16": 0.6769429066475088
+   },
+   "geomean": {
+    "cascade": 0.9646886422194362,
+    "oneshot": 0.7844346651200205,
+    "unique": 0.8917521899242608,
+    "frozen": 0.7318829559884156
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.8917521899242608
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9785068737076483
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9785068737076483
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9785068737076483
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.6769429066475088
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.6769429066475088
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.6769429066475088
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9785068737076483
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9785068737076483
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.8917521899242608
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.8917521899242608
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.8917521899242608
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.8917521899242608
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.8917521899242608
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.6769429066475088
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.6769429066475088
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.6769429066475088
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.6769429066475088
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/floydWarshall",
+   "device": "Tahiti",
+   "kernel": "floydWarshall",
+   "oracle_cf": 4,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.4089479166666667,
+    "4": 1.415509392496468,
+    "8": 1.3791384144787153,
+    "16": 1.35259,
+    "32": 0.49727573529411767
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.415509392496468,
+    "unique": 1.415509392496468,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.415509392496468
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/mriQ",
+   "device": "Tahiti",
+   "kernel": "mriQ",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9822677084129289,
+    "4": 0.9286250701694451,
+    "8": 0.8456529262016769,
+    "16": 0.45724632687224476
+   },
+   "geomean": {
+    "cascade": 0.9604484984307602,
+    "oneshot": 0.9822677084129289,
+    "unique": 0.9286250701694451,
+    "frozen": 0.45724632687224476
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9286250701694451
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9286250701694451
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 0.9822677084129289
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9286250701694451
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9286250701694451
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9286250701694451
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.9286250701694451
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9286250701694451
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.45724632687224476
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.45724632687224476
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.45724632687224476
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.45724632687224476
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.45724632687224476
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/mt",
+   "device": "Tahiti",
+   "kernel": "mt",
+   "oracle_cf": 16,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.3858040859088527,
+    "4": 1.917167910718168,
+    "8": 1.9410001362583458,
+    "16": 2.173915595468686,
+    "32": 2.00642498049753
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 1.917167910718168,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.917167910718168
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.917167910718168
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.917167910718168
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.917167910718168
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.917167910718168
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/mtLocal",
+   "device": "Tahiti",
+   "kernel": "mtLocal",
+   "oracle_cf": 8,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.4145656760719523,
+    "4": 1.9382824941810608,
+    "8": 2.0941301038978226,
+    "16": 1.9489068177619018,
+    "32": 1.9139912418648537
+   },
+   "geomean": {
+    "cascade": 1.1415197101626648,
+    "oneshot": 1.9489068177619018,
+    "unique": 1.9382824941810608,
+    "frozen": 1.138644071394719
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.9382824941810608
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 1.9489068177619018
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 1.9489068177619018
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 1.9489068177619018
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 1.9489068177619018
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.9489068177619018
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.9382824941810608
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.9382824941810608
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.9382824941810608
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.9382824941810608
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.9382824941810608
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 32,
+      "speedup": 1.9139912418648537
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/mvCoal",
+   "device": "Tahiti",
+   "kernel": "mvCoal",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.45229113484069927,
+    "4": 0.18052804253192928,
+    "8": 0.05357355737878417,
+    "16": 0.015255461477250485
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 0.3580360885010334,
+    "unique": 0.18052804253192928,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.18052804253192928
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/mvUncoal",
+   "device": "Tahiti",
+   "kernel": "mvUncoal",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.5689964895384605,
+    "4": 1.322223120044364,
+    "8": 1.183659163391721,
+    "16": 1.2513795028396963
+   },
+   "geomean": {
+    "cascade": 1.2513795028396963,
+    "oneshot": 1.2513795028396963,
+    "unique": 1.322223120044364,
+    "frozen": 1.2513795028396963
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 1.322223120044364
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 1.322223120044364
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 1.322223120044364
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 1.322223120044364
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 1.322223120044364
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 1.2513795028396963
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/nbody",
+   "device": "Tahiti",
+   "kernel": "nbody",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.039288747491733,
+    "4": 0.996840133768336,
+    "8": 0.6029932736361588,
+    "16": 0.3355983214738
+   },
+   "geomean": {
+    "cascade": 0.6029932736361588,
+    "oneshot": 0.5930298302339915,
+    "unique": 0.996840133768336,
+    "frozen": 0.3355983214738
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.996840133768336
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.3355983214738
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.6029932736361588
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.996840133768336
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.996840133768336
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.996840133768336
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.996840133768336
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.996840133768336
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.3355983214738
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.3355983214738
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.3355983214738
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.3355983214738
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.3355983214738
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/reduce",
+   "device": "Tahiti",
+   "kernel": "reduce",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9989398610457533,
+    "4": 0.9952465670641379,
+    "8": 0.9822756459035084,
+    "16": 0.8518311127046914
+   },
+   "geomean": {
+    "cascade": 0.9822756459035084,
+    "oneshot": 0.9952465670641379,
+    "unique": 0.9952465670641379,
+    "frozen": 0.8518311127046914
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 8,
+      "speedup": 0.9822756459035084
+     },
+     {
+      "seed": 1,
+      "cf": 8,
+      "speedup": 0.9822756459035084
+     },
+     {
+      "seed": 2,
+      "cf": 8,
+      "speedup": 0.9822756459035084
+     },
+     {
+      "seed": 3,
+      "cf": 8,
+      "speedup": 0.9822756459035084
+     },
+     {
+      "seed": 4,
+      "cf": 8,
+      "speedup": 0.9822756459035084
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9952465670641379
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 16,
+      "speedup": 0.8518311127046914
+     },
+     {
+      "seed": 1,
+      "cf": 16,
+      "speedup": 0.8518311127046914
+     },
+     {
+      "seed": 2,
+      "cf": 16,
+      "speedup": 0.8518311127046914
+     },
+     {
+      "seed": 3,
+      "cf": 16,
+      "speedup": 0.8518311127046914
+     },
+     {
+      "seed": 4,
+      "cf": 16,
+      "speedup": 0.8518311127046914
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/sgemm",
+   "device": "Tahiti",
+   "kernel": "sgemm",
+   "oracle_cf": 16,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.7754043927848742,
+    "4": 2.320110567958803,
+    "8": 2.6645364237044626,
+    "16": 2.888747806514672,
+    "32": 2.6747911377346503
+   },
+   "geomean": {
+    "cascade": 1.7754043927848742,
+    "oneshot": 1.7754043927848742,
+    "unique": 2.3201105679588028,
+    "frozen": 2.6747911377346503
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 1,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 2,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 3,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     },
+     {
+      "seed": 4,
+      "cf": 2,
+      "speedup": 1.7754043927848742
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 2.320110567958803
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 2.320110567958803
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 2.320110567958803
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 2.320110567958803
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 2.320110567958803
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 32,
+      "speedup": 2.6747911377346503
+     },
+     {
+      "seed": 1,
+      "cf": 32,
+      "speedup": 2.6747911377346503
+     },
+     {
+      "seed": 2,
+      "cf": 32,
+      "speedup": 2.6747911377346503
+     },
+     {
+      "seed": 3,
+      "cf": 32,
+      "speedup": 2.6747911377346503
+     },
+     {
+      "seed": 4,
+      "cf": 32,
+      "speedup": 2.6747911377346503
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/sobel",
+   "device": "Tahiti",
+   "kernel": "sobel",
+   "oracle_cf": 2,
+   "ladder": {
+    "1": 1.0,
+    "2": 1.0039895760571704,
+    "4": 0.9940945667353861,
+    "8": 0.8332004882752624,
+    "16": 0.5562307202845863,
+    "32": 0.2544772968703184
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 0.9940945667353861,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.9940945667353861
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.9940945667353861
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.9940945667353861
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.9940945667353861
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.9940945667353861
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/spmv",
+   "device": "Tahiti",
+   "kernel": "spmv",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.6097841889621056,
+    "4": 0.3507594393670343,
+    "8": 0.19577723489509768,
+    "16": 0.10929956697796647
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 0.4325212941782265,
+    "unique": 0.3507594393670343,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.3507594393670343
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "Tahiti/stencil",
+   "device": "Tahiti",
+   "kernel": "stencil",
+   "oracle_cf": 1,
+   "ladder": {
+    "1": 1.0,
+    "2": 0.9304193191063147,
+    "4": 0.8034839307787391,
+    "8": 0.7192974545064225,
+    "16": 0.6662427604214378
+   },
+   "geomean": {
+    "cascade": 1.0,
+    "oneshot": 1.0,
+    "unique": 0.8034839307787391,
+    "frozen": 1.0
+   },
+   "picks": {
+    "cascade": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "oneshot": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ],
+    "unique": [
+     {
+      "seed": 0,
+      "cf": 4,
+      "speedup": 0.8034839307787391
+     },
+     {
+      "seed": 1,
+      "cf": 4,
+      "speedup": 0.8034839307787391
+     },
+     {
+      "seed": 2,
+      "cf": 4,
+      "speedup": 0.8034839307787391
+     },
+     {
+      "seed": 3,
+      "cf": 4,
+      "speedup": 0.8034839307787391
+     },
+     {
+      "seed": 4,
+      "cf": 4,
+      "speedup": 0.8034839307787391
+     }
+    ],
+    "frozen": [
+     {
+      "seed": 0,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 1,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 2,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 3,
+      "cf": 1,
+      "speedup": 1.0
+     },
+     {
+      "seed": 4,
+      "cf": 1,
+      "speedup": 1.0
+     }
+    ]
+   }
+  }
+ ],
+ "data_sha256": "a33a54ec60fe2da69b1c82efd6c88eafc1d1bc6af4b9e61b93a1bcbb017c7508"
+}

@@ -1,0 +1,13 @@
+# Structural numbers: years, factor rungs, seed count, network width, bootstrap replicates
+2014
+2017
+1
+2
+4
+5
+8
+32
+64
+10000
+# License version in "CC BY 4.0"
+4.0

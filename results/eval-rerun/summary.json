@@ -1,0 +1,83 @@
+{
+ "per_method": {
+  "cascade": {
+   "geomean": 0.9309950161899581,
+   "arith_mean": 1.035499748170265,
+   "min": 0.1013378529231879
+  },
+  "frozen": {
+   "geomean": 0.7759527671447705,
+   "arith_mean": 0.9599294438297193,
+   "min": 0.02016889053259236
+  },
+  "oneshot": {
+   "geomean": 0.9021663800576416,
+   "arith_mean": 1.0337060262725104,
+   "min": 0.08133499041952198
+  },
+  "unique": {
+   "geomean": 1.0311031922779457,
+   "arith_mean": 1.1726536068472135,
+   "min": 0.18052804253192928
+  }
+ },
+ "per_device": {
+  "Cypress": {
+   "cascade": 0.9664621855944124,
+   "frozen": 0.7383583018398603,
+   "oneshot": 1.0764305733767252,
+   "unique": 1.1359460568308732
+  },
+  "Kepler": {
+   "cascade": 0.8188634863271783,
+   "frozen": 0.6714493879348502,
+   "oneshot": 0.7162621571219538,
+   "unique": 0.9354489703241945
+  },
+  "Tahiti": {
+   "cascade": 1.0196372572344699,
+   "frozen": 0.9423785971622994,
+   "oneshot": 0.9523616209928034,
+   "unique": 1.031640978395569
+  }
+ },
+ "primary_cascade_vs_oneshot": {
+  "ratio": 1.0319548996388832,
+  "ci_low": 0.9026891188984261,
+  "ci_high": 1.2243754538225557,
+  "n_cases": 51,
+  "n_kernels": 17,
+  "a_better": 16,
+  "b_better": 15,
+  "decision": "inconclusive",
+  "discordant": 31,
+  "discordant_floor_met": true
+ },
+ "mechanism_cascade_vs_frozen": {
+  "ratio": 1.1998088744701405,
+  "ci_low": 1.041298088259397,
+  "ci_high": 1.449954064896816,
+  "n_cases": 51,
+  "n_kernels": 17,
+  "a_better": 20,
+  "b_better": 3,
+  "decision": "a better",
+  "discordant": 23,
+  "discordant_floor_met": true
+ },
+ "secondary_cascade_vs_unique": {
+  "ratio": 0.9029115835954058,
+  "ci_low": 0.7947943176859921,
+  "ci_high": 1.0571624029320588,
+  "n_cases": 51,
+  "n_kernels": 17,
+  "a_better": 18,
+  "b_better": 33,
+  "decision": "inconclusive",
+  "discordant": 51,
+  "discordant_floor_met": true
+ },
+ "frozen_differs_from_cascade": 86,
+ "frozen_rows": 255,
+ "sd_log_cascade_over_oneshot": 0.4980867411000997
+}

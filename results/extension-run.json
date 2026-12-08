@@ -1,0 +1,16 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c <prt.integrity.run_with_receipt wrapper> running: environment/.venv/bin/python -W ignore::RuntimeWarning scripts/run_eval.py (receipt results/eval/receipt-eval.json.gz, log results/eval/log.txt)",
+ "started": "2026-12-06T00:16:46+0530",
+ "finished": "2026-12-06T00:17:30+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/eval/rows.csv",
+  "results/eval/per_case.csv",
+  "results/eval/summary.json",
+  "results/eval/progress.jsonl",
+  "results/eval/log.txt",
+  "results/eval/receipt-eval.json.gz"
+ ],
+ "receipts": 1
+}

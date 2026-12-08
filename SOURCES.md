@@ -1,0 +1,10 @@
+# Sources
+
+| Source | URL | Version or commit | License | Used for |
+|---|---|---|---|---|
+| Magni, Dubach, O'Boyle, "Automatic Optimization of Thread-Coarsening for Graphics Processors", PACT 2014 | https://doi.org/10.1145/2628071.2628087 ; accepted version https://www.research.ed.ac.uk/files/19958629/magni14pact.pdf, fetched via https://web.archive.org/web/20221127062631/https://www.pure.ed.ac.uk/ws/portalfiles/portal/19958629/magni14pact.pdf | Peer reviewed accepted version, 13 pages, sha256 0e326b53fa801f41b31238e6ebfcf90e78f95502566ecc5f3526c36d1984ec02 | Copyright retained by the authors (Edinburgh Research Explorer terms); read only, not redistributed | The paper being reproduced: method, evaluation, Figure 10, Table 5 |
+| Cummins, Petoumenos, Wang, Leather, paper-end2end-dl repository (DeepTune, PACT 2017) | https://github.com/ChrisCummins/paper-end2end-dl | df6fa690cbf18bdcab23f26c5832f36884f037b5 | GPL-3.0 (LICENSE file, 674 lines) | Released thread-coarsening measurements (data/case-study-b/pact-2014-runtimes.csv, sha256 a939931e48a98fab3bf2a76079e9233f16045be39b3046288a228de88329ecaf; pact-2014-oracles.csv, sha256 34f3ed943494bee8a030c5f8877ebcaa3d39a679154307f841e8c54e113005c1) and its scikit-learn reimplementation of the cascade model (code/Case Study B.ipynb) |
+| Cummins et al., "End-to-end Deep Learning of Optimization Heuristics", PACT 2017 | https://github.com/ChrisCummins/paper-end2end-dl/raw/master/paper.pdf | Same commit, sha256 6484f0144f092dc026a5ade26c21684bef31653327eab92409a8cd7592fb2139 | Inside the GPL-3.0 repository | Title block checked for authorship only (O'Boyle not an author) |
+| University of Edinburgh School of Informatics staff page | https://www.inf.ed.ac.uk/people/staff/Michael_O'Boyle.html | Checked 2026-12-05 | Website terms | Title, unit, email |
+| Michael O'Boyle personal page | https://homepages.inf.ed.ac.uk/mob/ | Checked 2026-12-05 | Website terms | Research interests, contact |
+| OpenAlex work record | https://api.openalex.org/works/doi:10.1145/2628071.2628087 | Queried 2026-12-05 | CC0 metadata | Locating the open-access copy and author affiliations |

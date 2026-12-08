@@ -1,0 +1,112 @@
+{
+ "pairs": [
+  {
+   "name": "light body text",
+   "fg": "#1b211a",
+   "bg": "#f5f6f1",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text",
+   "fg": "#4b5749",
+   "bg": "#f5f6f1",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text and links",
+   "fg": "#3c6e00",
+   "bg": "#f5f6f1",
+   "kind": "text"
+  },
+  {
+   "name": "light panel text",
+   "fg": "#1b211a",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on panel",
+   "fg": "#3c6e00",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light button text on accent",
+   "fg": "#ffffff",
+   "bg": "#3c6e00",
+   "kind": "text"
+  },
+  {
+   "name": "light chart curve and rules",
+   "fg": "#5f6b5c",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light one-shot marker",
+   "fg": "#7a4a12",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border",
+   "fg": "#6d7a69",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body text",
+   "fg": "#e4eadf",
+   "bg": "#121611",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text",
+   "fg": "#a8b4a2",
+   "bg": "#121611",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text and links",
+   "fg": "#9fcf62",
+   "bg": "#121611",
+   "kind": "text"
+  },
+  {
+   "name": "dark panel text",
+   "fg": "#e4eadf",
+   "bg": "#1b2119",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on panel",
+   "fg": "#9fcf62",
+   "bg": "#1b2119",
+   "kind": "text"
+  },
+  {
+   "name": "dark button text on accent",
+   "fg": "#121611",
+   "bg": "#9fcf62",
+   "kind": "text"
+  },
+  {
+   "name": "dark chart curve and rules",
+   "fg": "#8f9c8a",
+   "bg": "#1b2119",
+   "kind": "ui"
+  },
+  {
+   "name": "dark one-shot marker",
+   "fg": "#e0a560",
+   "bg": "#1b2119",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border",
+   "fg": "#86937f",
+   "bg": "#1b2119",
+   "kind": "ui"
+  }
+ ]
+}
