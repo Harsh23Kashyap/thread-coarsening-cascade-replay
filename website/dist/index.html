@@ -23,8 +23,9 @@
     <div id="app">
       <section class="lead" aria-labelledby="question">
         <div class="lead-paper">
-          <p class="kicker">The question</p>
-          <h1 id="question">Does a model that coarsens a GPU kernel one step at a time choose better than one that picks the factor in a single guess?</h1>
+          <p class="kicker">The study</p>
+          <h1 id="question">Choosing GPU coarsening factors</h1>
+<details class="study-question"><summary>Read the full question</summary><p>Does a model that coarsens a GPU kernel one step at a time choose better than one that picks the factor in a single guess?</p></details>
           <p>Thread coarsening merges several GPU threads into one. Magni, Dubach and O'Boyle (PACT 2014) trained a cascade of small neural networks that doubles the coarsening factor, reads the features of the coarsened kernel, and stops when the next step is predicted not to help. On four GPUs they reported that it beat the single factor with the best average speedup.</p>
         </div>
         <div class="lead-ours panel">
