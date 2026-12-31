@@ -21,7 +21,7 @@
   <header class="masthead">
     <p class="wordmark"><span class="tick" aria-hidden="true"></span>Coarsening cascade replay</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" class="panel" hidden>
       <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
@@ -79,7 +79,7 @@
           </div>
           <p id="compare" class="compare" aria-live="polite"></p>
           <p><button id="export" type="button">Export this case as JSON</button></p>
-          <p class="muted">The export carries the data hash and claim ids; <code>python3 website/tools/check_export.py &lt;file&gt;</code> recomputes it from the shipped data.</p>
+          <p class="muted">The export includes the data hash and claim IDs. The repository’s export checker compares the numbers with the released runtimes.</p>
         </div>
       </section>
 

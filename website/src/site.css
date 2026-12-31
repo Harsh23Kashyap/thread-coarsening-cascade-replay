@@ -99,3 +99,14 @@ footer { padding-top: 24px; padding-bottom: 40px; color: var(--muted); font-size
 #evidence-table { min-height: 9rem; }
 #compare { min-height: 4.5em; }
 .lead p, .compare { hyphens: manual; }
+
+.controls select {
+  display: block;
+  contain: inline-size;
+  text-overflow: ellipsis;
+}
+
+.controls label:has(select) {
+  overflow: clip;
+  overflow-clip-margin: 6px;
+}
