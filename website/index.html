@@ -15,6 +15,7 @@
   }
 }
 </style>
+<style>.opening-jump{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:0.2em}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,6 +33,7 @@
         <div class="lead-paper">
           <p class="kicker">The study</p>
           <h1 id="question">Choosing GPU coarsening factors</h1>
+          <p><a class="action opening-jump" href="#bench">Open the case bench</a></p>
 <details class="study-question"><summary>Read the full question</summary><p>Does a model that coarsens a GPU kernel one step at a time choose better than one that picks the factor in a single guess?</p></details>
           <p>Thread coarsening merges several GPU threads into one. Magni, Dubach and O'Boyle (PACT 2014) trained a cascade of small neural networks that doubles the coarsening factor, reads the features of the coarsened kernel, and stops when the next step is predicted not to help. On four GPUs they reported that it beat the single factor with the best average speedup.</p>
         </div>
@@ -40,11 +42,10 @@
           <p class="finding">On <span class="num">51</span> kernel and device cases, the cascade against a one-shot classifier had a geomean speedup ratio of <span class="num">1.032</span>, <span class="num">95</span>% CI <span class="num">0.903</span> to <span class="num">1.224</span>. By the pre-registered rule that is inconclusive.</p>
           <p>Control on the same <span class="num">51</span> cases: geomean speedup over no coarsening <span class="num">0.931</span> for the cascade, <span class="num">0.902</span> for the one-shot classifier.</p>
           <p id="saved-example" class="saved"></p>
-          <p><a class="action" href="#bench">Open the case bench</a></p>
         </div>
       </section>
 
-      <section id="bench" class="bench" aria-labelledby="bench-title">
+      <section id="bench" tabindex="-1" class="bench" aria-labelledby="bench-title">
         <h2 id="bench-title">Case bench: one kernel on one GPU</h2>
         <p class="muted">Pick a case and a predictor to compare with the cascade. Every value comes from the validated evaluation run; the ladder is the released runtime at each factor divided into the runtime at factor 1.</p>
         <div class="controls">
